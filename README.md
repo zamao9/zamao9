@@ -12,5 +12,4 @@ React · TypeScript · Vite · Sass / SCSS · Git
 
 Веб-приложение для управления задачами и отслеживания рабочего процесса команды.
 
-[Live Demo](https://taskflow-template.vercel.app/)    
-[Исходный код](https://github.com/zamao9/taskflow-template)
+[Live Demo](https://taskflow-template.vercel.app/) / [Исходный код](https://github.com/zamao9/taskflow-template)
