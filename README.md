@@ -1,16 +1,15 @@
-## Hi there 👋
+Frontend Developer
 
-<!--
-**zamao9/zamao9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю веб-приложения на React и TypeScript. Использую адаптивную вёрстку, Sass и архитектуру Feature-Sliced Design (FSD).
 
-Here are some ideas to get you started:
+Стек
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+React · TypeScript · Vite · Sass / SCSS · Git
+
+Проекты
+
+TaskFlow
+Веб-приложение для управления задачами и отслеживания рабочего процесса команды.
+
+[Live Demo](https://taskflow-template.vercel.app/)
+[Исходный код](https://github.com/zamao9/taskflow-template)
