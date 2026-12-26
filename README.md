@@ -1,14 +1,14 @@
-*Frontend Developer*
+#Frontend Developer#
 
 Разрабатываю веб-приложения на React и TypeScript. Использую адаптивную вёрстку, Sass и архитектуру Feature-Sliced Design (FSD).
 
-**Стек**
+###Стек###
 
 React · TypeScript · Vite · Sass / SCSS · Git
 
-**Проекты**
+###Проекты###
 
-***TaskFlow***
+##TaskFlow##
 
 Веб-приложение для управления задачами и отслеживания рабочего процесса команды.
 
